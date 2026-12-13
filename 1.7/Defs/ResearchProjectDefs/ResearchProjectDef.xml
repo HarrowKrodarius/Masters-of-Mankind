@@ -1,0 +1,96 @@
+<Defs>
+
+	<ResearchProjectDef ParentName="GW_ImperiumTechBase">
+		<defName>GW_Rulers_MasterForge</defName>
+		<label>Vulkan's autoforge</label>
+        <description>Design an autoforge worthy of Vulkan, the Primarch of the Salamanders.</description>
+		<prerequisites>
+			<li>GW_Cogitator</li>
+		</prerequisites>
+            <researchViewX>9.00</researchViewX>
+            <researchViewY>3.40</researchViewY>
+        <baseCost>8000</baseCost>
+        <modExtensions>
+            <li Class="GW_Frame.DefModExtension_ExtraPrerequisiteActions">
+                <StudyLocation>GW_Cogitator</StudyLocation>
+                <ItemStudyRequirements>
+                    <li Class="GW_Frame.StudyRequirement">
+                        <StudyObject>GW_Ruler_GoldenSTC</StudyObject>
+                        <NumberRequired>1</NumberRequired>
+                    </li>    
+                </ItemStudyRequirements>
+            </li>
+        </modExtensions>
+	</ResearchProjectDef>
+
+
+	<ResearchProjectDef ParentName="GW_ImperiumTechBase">
+		<defName>GW_Rulers_OneTrueArmor</defName>
+		<label>One True Armor</label>
+        <description>Replicate the arms and armor of the Emperor of Mankind Himself.</description>
+		<prerequisites>
+			<li>GW_Rulers_MasterForge</li>
+		</prerequisites>
+		<researchViewX>10.00</researchViewX>
+		<researchViewY>3.80</researchViewY>
+        <baseCost>9000</baseCost>
+        <modExtensions>
+            <li Class="GW_Frame.DefModExtension_ExtraPrerequisiteActions">
+                <StudyLocation>GW_Cogitator</StudyLocation>
+                <ItemStudyRequirements>
+                    <li Class="GW_Frame.StudyRequirement">
+                        <StudyObject>GW_Ruler_GoldenSTC</StudyObject>
+                        <NumberRequired>1</NumberRequired>
+                    </li>    
+                </ItemStudyRequirements>
+            </li>
+        </modExtensions>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="GW_ImperiumTechBase">
+		<defName>GW_Rulers_FirstCaptainr</defName>
+		<label>The Chief Custodian</label>
+        <description>Replicate the wargear of Constantine Valdor, the First of the Ten Thousand.</description>
+		<prerequisites>
+			<li>GW_Rulers_MasterForge</li>
+		</prerequisites>
+		<researchViewX>10.00</researchViewX>
+		<researchViewY>3.30</researchViewY>
+        <baseCost>8000</baseCost>
+        <modExtensions>
+            <li Class="GW_Frame.DefModExtension_ExtraPrerequisiteActions">
+                <StudyLocation>GW_Cogitator</StudyLocation>
+                <ItemStudyRequirements>
+                    <li Class="GW_Frame.StudyRequirement">
+                        <StudyObject>GW_Ruler_GoldenSTC</StudyObject>
+                        <NumberRequired>1</NumberRequired>
+                    </li>    
+                </ItemStudyRequirements>
+            </li>
+        </modExtensions>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="GW_ImperiumTechBase">
+		<defName>GW_Rulers_EmperorRightHand</defName>
+		<label>The Sigillite</label>
+        <description>Replicate the regalia of Malcador the Sigillite, the Emperor's right hand.</description>
+		<prerequisites>
+			<li>GW_Rulers_MasterForge</li>
+		</prerequisites>
+		<researchViewX>10.00</researchViewX>
+		<researchViewY>4.30</researchViewY>
+        <baseCost>8000</baseCost>
+        <modExtensions>
+            <li Class="GW_Frame.DefModExtension_ExtraPrerequisiteActions">
+                <StudyLocation>GW_Cogitator</StudyLocation>
+                <ItemStudyRequirements>
+                    <li Class="GW_Frame.StudyRequirement">
+                        <StudyObject>GW_Ruler_GoldenSTC</StudyObject>
+                        <NumberRequired>1</NumberRequired>
+                    </li>    
+                </ItemStudyRequirements>
+            </li>
+        </modExtensions>
+	</ResearchProjectDef>
+
+</Defs>
