@@ -317,7 +317,7 @@
 		</value>
 	</Operation>
 
-	<!--===== Legion of the Damned power armour (values CE uses for Angels of Death Tacticus and Gravis armour) =====-->
+	<!--===== Legion of the Damned power armour (values CE uses for Angels of Death Tacticus and Gravis armour). Legion pawns wear no backpack, so the armour itself carries their spare magazines =====-->
 
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="GW_Rulers_FirstbornArmor"]/statBases</xpath>
@@ -336,6 +336,13 @@
 		<xpath>Defs/ThingDef[defName="GW_Rulers_FirstbornArmor"]/statBases/ArmorRating_Blunt</xpath>
 		<value>
 			<ArmorRating_Blunt>350</ArmorRating_Blunt>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_Rulers_FirstbornArmor"]/equippedStatOffsets</xpath>
+		<value>
+			<CarryWeight>60</CarryWeight>
+			<CarryBulk>40</CarryBulk>
 		</value>
 	</Operation>
 	<Operation Class="PatchOperationAdd">
@@ -358,6 +365,13 @@
 		</value>
 	</Operation>
 	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_Rulers_PrimarisArmor"]/equippedStatOffsets</xpath>
+		<value>
+			<CarryWeight>60</CarryWeight>
+			<CarryBulk>40</CarryBulk>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="GW_Rulers_GravisArmor"]/statBases</xpath>
 		<value>
 			<Bulk>300</Bulk>
@@ -374,6 +388,13 @@
 		<xpath>Defs/ThingDef[defName="GW_Rulers_GravisArmor"]/statBases/ArmorRating_Blunt</xpath>
 		<value>
 			<ArmorRating_Blunt>500</ArmorRating_Blunt>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_Rulers_GravisArmor"]/equippedStatOffsets</xpath>
+		<value>
+			<CarryWeight>80</CarryWeight>
+			<CarryBulk>55</CarryBulk>
 		</value>
 	</Operation>
 
