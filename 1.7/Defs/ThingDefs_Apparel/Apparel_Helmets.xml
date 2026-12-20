@@ -69,6 +69,9 @@
 	
 	<ThingDef ParentName="GW_Rulers_HelmetBase">
 		<defName>GW_Rulers_EmperorHelmetW</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_MastersOfMankind</li>
+		</thingCategories>
 		<label>Emperor's laurels (W)</label>
 		<description>A magnificent golden wreath like that worn by the Emperor of Mankind. Surely it is no ordinary wreath, for it is radiant with glory. \n\nCrippled by His final duel with Horus, the Emperor was ferried to the Imperial Palace and placed upon the Golden Throne. There he has sat for ten thousand years, shining a great Warp beacon - the Astronomican - so that ships travelling through the Warp may find their path through the Immaterium. \n\nThousands of psykers are sacrificed to Him every day, their strength consumed to prolong the dying Emperor's life.</description>
 		<graphicData>
@@ -149,6 +152,9 @@
 	
 	<ThingDef ParentName="GW_Rulers_HelmetBase">
 		<defName>GW_Rulers_EmperorHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_MastersOfMankind</li>
+		</thingCategories>
 		<label>Emperor's laurels</label>
 		<description>A magnificent golden wreath like that worn by the Emperor of Mankind. Surely it is no ordinary wreath, for it is radiant with glory. \n\nCrippled by His final duel with Horus, the Emperor was ferried to the Imperial Palace and placed upon the Golden Throne. There he has sat for ten thousand years, shining a great Warp beacon - the Astronomican - so that ships travelling through the Warp may find their path through the Immaterium. \n\nThousands of psykers are sacrificed to Him every day, their strength consumed to prolong the dying Emperor's life.</description>
 		<graphicData>
@@ -220,6 +226,9 @@
 	
 	<ThingDef ParentName="GW_Rulers_HelmetBase">
 		<defName>GW_Rulers_ValdorHelmetW</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Headgear</li>
+		</thingCategories>
 		<label>Corinthine Warplate helmet (W)</label>
 		<description>A masterfully-crafted helmet, built to match the Corinthine Warplate. \n\nSome time after the end of the Horus Heresy, Constantin Valdor slipped away from the Imperial Palace and disappeared into the night, never to be seen again. His last known words were "Only in Death".</description>
 		<graphicData>
@@ -295,6 +304,9 @@
 	
 	<ThingDef ParentName="GW_Rulers_HelmetBase">
 		<defName>GW_Rulers_ValdorHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Headgear</li>
+		</thingCategories>
 		<label>Corinthine Warplate helmet</label>
 		<description>A masterfully-crafted helmet, built to match the Corinthine Warplate. \n\nSome time after the end of the Horus Heresy, Constantin Valdor slipped away from the Imperial Palace and disappeared into the night, never to be seen again. His last known words were "Only in Death".</description>
 		<graphicData>
@@ -361,6 +373,9 @@
 	
 	<ThingDef ParentName="GW_Rulers_HelmetBase">
 		<defName>GW_Rulers_MalcadorHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_MastersOfMankind</li>
+		</thingCategories>
 		<label>Malcador's hood</label>
 		<description>A specially-reinforced hood to match the robes of Malcador the Sigillite. It may appear to be mere cloth, but it provides a surprising amount of protection. \n\nTo allow the Emperor to go and face Horus aboard the &lt;i&gt;Vengeful Spirit&lt;/i&gt;, Malcador took His place on the Golden Throne, preventing the daemons from breaking through the Webway gate to Terra. Though his psychic powers were great, they still paled in comparison to the Emperor's own, and the strain was too great for him to bear. Enduring even past the disintegration of his own body, he only allowed his soul to fizzle out of existence when his duty was done.</description>
 		<graphicData>
@@ -433,6 +448,9 @@
 	</ThingDef>
 	
 	<ThingDef Abstract="true" Name="GW_RulersAOD_HelmetBase" ParentName="ArmorHelmetMakeableBase">
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Astartes_Headgear</li>
+		</thingCategories>
 		<techLevel>Spacer</techLevel>
 		<graphicData>
 			<graphicClass>Graphic_Single</graphicClass>
