@@ -11,7 +11,7 @@
 -->
 <Patch>
 
-	<!--===== The One True Armour and Corinthine Warplate (relic power armour, above Custodian plate) =====-->
+	<!--===== The One True Armour and Corinthine Warplate (lore: the finest armour ever made, above Allarus Terminator plate) =====-->
 
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="GW_Rulers_EmperorArmor"]/statBases</xpath>
@@ -23,13 +23,13 @@
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="GW_Rulers_EmperorArmor"]/statBases/ArmorRating_Sharp</xpath>
 		<value>
-			<ArmorRating_Sharp>120</ArmorRating_Sharp>
+			<ArmorRating_Sharp>160</ArmorRating_Sharp>
 		</value>
 	</Operation>
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="GW_Rulers_EmperorArmor"]/statBases/ArmorRating_Blunt</xpath>
 		<value>
-			<ArmorRating_Blunt>900</ArmorRating_Blunt>
+			<ArmorRating_Blunt>1100</ArmorRating_Blunt>
 		</value>
 	</Operation>
 	<Operation Class="PatchOperationAdd">
@@ -49,13 +49,13 @@
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="GW_Rulers_EmperorArmorW"]/statBases/ArmorRating_Sharp</xpath>
 		<value>
-			<ArmorRating_Sharp>120</ArmorRating_Sharp>
+			<ArmorRating_Sharp>160</ArmorRating_Sharp>
 		</value>
 	</Operation>
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="GW_Rulers_EmperorArmorW"]/statBases/ArmorRating_Blunt</xpath>
 		<value>
-			<ArmorRating_Blunt>900</ArmorRating_Blunt>
+			<ArmorRating_Blunt>1100</ArmorRating_Blunt>
 		</value>
 	</Operation>
 	<Operation Class="PatchOperationAdd">
@@ -75,13 +75,13 @@
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="GW_Rulers_ValdorArmor"]/statBases/ArmorRating_Sharp</xpath>
 		<value>
-			<ArmorRating_Sharp>100</ArmorRating_Sharp>
+			<ArmorRating_Sharp>130</ArmorRating_Sharp>
 		</value>
 	</Operation>
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="GW_Rulers_ValdorArmor"]/statBases/ArmorRating_Blunt</xpath>
 		<value>
-			<ArmorRating_Blunt>850</ArmorRating_Blunt>
+			<ArmorRating_Blunt>950</ArmorRating_Blunt>
 		</value>
 	</Operation>
 	<Operation Class="PatchOperationAdd">
@@ -101,13 +101,13 @@
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="GW_Rulers_ValdorArmorW"]/statBases/ArmorRating_Sharp</xpath>
 		<value>
-			<ArmorRating_Sharp>100</ArmorRating_Sharp>
+			<ArmorRating_Sharp>130</ArmorRating_Sharp>
 		</value>
 	</Operation>
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="GW_Rulers_ValdorArmorW"]/statBases/ArmorRating_Blunt</xpath>
 		<value>
-			<ArmorRating_Blunt>850</ArmorRating_Blunt>
+			<ArmorRating_Blunt>950</ArmorRating_Blunt>
 		</value>
 	</Operation>
 	<Operation Class="PatchOperationAdd">
