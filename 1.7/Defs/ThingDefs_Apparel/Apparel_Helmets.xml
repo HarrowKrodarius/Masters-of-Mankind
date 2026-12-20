@@ -449,7 +449,7 @@
 	
 	<ThingDef Abstract="true" Name="GW_RulersAOD_HelmetBase" ParentName="ArmorHelmetMakeableBase">
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_Astartes_Headgear</li>
+			<li>GW_Apparel_Astartes_LegionOfTheDamned</li>
 		</thingCategories>
 		<techLevel>Spacer</techLevel>
 		<graphicData>
