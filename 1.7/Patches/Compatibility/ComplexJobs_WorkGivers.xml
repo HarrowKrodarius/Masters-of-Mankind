@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  [FSF] Complex Jobs (FrozenSnowFox.ComplexJobs) compatibility.
+  Vulkan's autoforge fabricates gear, so it joins the other GrimWorld
+  fabrication benches in FSFFabrication ("Fabricate").
+  Applies only when Complex Jobs is active.
+-->
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>[FSF] Complex Jobs</li>
+		</mods>
+		<match Class="PatchOperationReplace">
+			<xpath>/Defs/WorkGiverDef[defName="GW_Ruler_Autoforge"]/workType</xpath>
+			<value>
+				<workType>FSFFabrication</workType>
+			</value>
+		</match>
+	</Operation>
+</Patch>
