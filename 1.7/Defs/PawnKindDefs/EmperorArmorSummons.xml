@@ -53,7 +53,7 @@
         <Neanderthal MayRequire="Ludeon.RimWorld.Biotech">0.03</Neanderthal>
         <Hussar MayRequire="Ludeon.RimWorld.Biotech">0.4</Hussar>
         <Genie MayRequire="Ludeon.RimWorld.Biotech">0.03</Genie>
-        <Starjack MayRequire="Ludeon.RimWorld.BiotechLudeon.RimWorld.Odyssey">0.03</Starjack>
+        <Starjack MayRequire="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Odyssey">0.03</Starjack>
       </xenotypeChances>
     </xenotypeSet>
     <maxGenerationAge>40</maxGenerationAge>
@@ -153,7 +153,7 @@
         <Neanderthal MayRequire="Ludeon.RimWorld.Biotech">0.03</Neanderthal>
         <Hussar MayRequire="Ludeon.RimWorld.Biotech">0.4</Hussar>
         <Genie MayRequire="Ludeon.RimWorld.Biotech">0.03</Genie>
-        <Starjack MayRequire="Ludeon.RimWorld.BiotechLudeon.RimWorld.Odyssey">0.03</Starjack>
+        <Starjack MayRequire="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Odyssey">0.03</Starjack>
       </xenotypeChances>
     </xenotypeSet>
     <maxGenerationAge>40</maxGenerationAge>
@@ -256,7 +256,7 @@
         <Neanderthal MayRequire="Ludeon.RimWorld.Biotech">0.03</Neanderthal>
         <Hussar MayRequire="Ludeon.RimWorld.Biotech">0.4</Hussar>
         <Genie MayRequire="Ludeon.RimWorld.Biotech">0.03</Genie>
-        <Starjack MayRequire="Ludeon.RimWorld.BiotechLudeon.RimWorld.Odyssey">0.03</Starjack>
+        <Starjack MayRequire="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Odyssey">0.03</Starjack>
       </xenotypeChances>
     </xenotypeSet>
     <maxGenerationAge>40</maxGenerationAge>
@@ -355,7 +355,7 @@
         <Neanderthal MayRequire="Ludeon.RimWorld.Biotech">0.03</Neanderthal>
         <Hussar MayRequire="Ludeon.RimWorld.Biotech">0.4</Hussar>
         <Genie MayRequire="Ludeon.RimWorld.Biotech">0.03</Genie>
-        <Starjack MayRequire="Ludeon.RimWorld.BiotechLudeon.RimWorld.Odyssey">0.03</Starjack>
+        <Starjack MayRequire="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Odyssey">0.03</Starjack>
       </xenotypeChances>
     </xenotypeSet>
     <maxGenerationAge>40</maxGenerationAge>
