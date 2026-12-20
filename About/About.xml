@@ -1,48 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-	<name>GrimWorld 40,000 - Masters of Mankind</name>
-	<author>HarrowKrodarius, Clashgore, Abomination, Sandwish, KitchenSink, Alma_D, Serina, atxmatt2510</author>
-	<packageId>grimworld.HighestRulers</packageId>
-	<modIconPath IgnoreIfNoMatchingField="True">UI/Icons/MastersOfMankindModIcon</modIconPath>
-	<supportedVersions>
-      <li>1.7</li>
-   </supportedVersions>
-  <modDependenciesByVersion>
-		<v1.6>
-			<li>
-				<packageId>Grimworld.Framework</packageId>
-				<displayName>GrimWorld 40,000 - Framework</displayName>
-				<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=3119805903</steamWorkshopUrl>
-				<downloadUrl>https://github.com/GrimWorld-40-000/GrimWorld-Framework</downloadUrl>
-			</li>
-			<li>
-				<packageId>Grimworld.Core</packageId>
-				<displayName>Grimworld 40,000 - Core Imperialis</displayName>
-				<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3018671708</steamWorkshopUrl>
-				<downloadUrl>https://github.com/GrimWorld-40-000/Core-Imperialis</downloadUrl>
-			</li>
-		</v1.6>
-		<v1.7>
-			<li>
-				<packageId>Grimworld.Framework</packageId>
-				<displayName>GrimWorld 40,000 - Framework</displayName>
-				<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=3119805903</steamWorkshopUrl>
-				<downloadUrl>https://github.com/GrimWorld-40-000/GrimWorld-Framework</downloadUrl>
-			</li>
-			<li>
-				<packageId>Grimworld.Core</packageId>
-				<displayName>Grimworld 40,000 - Core Imperialis</displayName>
-				<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3018671708</steamWorkshopUrl>
-				<downloadUrl>https://github.com/GrimWorld-40-000/Core-Imperialis</downloadUrl>
-			</li>
-		</v1.7>
-	</modDependenciesByVersion>
-	<loadAfter>
-		<li>ceteam.combatextended</li>
-		<li>SmashPhil.VehicleFramework</li>
-		<li>Grimworld.Core</li>
-	</loadAfter>
+  <name>GrimWorld 40,000 - Masters of Mankind [Unofficial Continuation]</name>
+  <author>Harrow Krodarius &amp; Original GrimWorld Team</author>
+  <packageId>grimworld.HighestRulers</packageId>
+  <modVersion>1.0.0</modVersion>
+  <modIconPath IgnoreIfNoMatchingField="True">UI/Icons/MastersOfMankindModIcon</modIconPath>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <url>https://github.com/HarrowKrodarius/Masters-of-Mankind</url>
+  <modDependencies>
+    <li>
+      <packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
+      <displayName>Vanilla Expanded Framework</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2023507013</steamWorkshopUrl>
+      <downloadUrl>https://github.com/Vanilla-Expanded/VanillaExpandedFramework</downloadUrl>
+    </li>
+    <li>
+      <packageId>Grimworld.Framework</packageId>
+      <displayName>GrimWorld 40,000 - Framework [Unofficial Continuation]</displayName>
+      <downloadUrl>https://github.com/HarrowKrodarius/GrimWorld-Framework</downloadUrl>
+    </li>
+    <li>
+      <packageId>Grimworld.Core</packageId>
+      <displayName>GrimWorld 40,000 - Core Imperialis [Unofficial Continuation]</displayName>
+      <downloadUrl>https://github.com/HarrowKrodarius/Core-Imperialis</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>Ludeon.RimWorld</li>
+    <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+    <li>Grimworld.Framework</li>
+    <li>Grimworld.Core</li>
+    <li>HappyPurging.AgeofDarkness</li>
+    <li>kentington.saveourship2</li>
+    <li>ceteam.combatextended</li>
+  </loadAfter>
+  <description>
+Unofficial continuation of GrimWorld 40,000 - Masters of Mankind.
 
-	<description>
+Maintained by Harrow Krodarius, based on the work of the Original GrimWorld Team.
+
+This continuation targets RimWorld 1.7 and requires Vanilla Expanded Framework and the maintained GrimWorld Framework and Core Imperialis modules. Angels of Death is optional and adds an extra research link for Vulkan's Autoforge. Save Our Ship 2 and Combat Extended are optional.
+
+The original package ID is kept for compatibility. Do not enable this continuation alongside another version of Masters of Mankind that uses the same package ID.
+
+This is an unofficial, non-commercial community continuation. It is not affiliated with the original GrimWorld development team, Ludeon Studios or Games Workshop. All original contributor credits and licensing terms remain in effect.
+
+Original description:
 "The universe has many horrors yet to throw at us. This is not the end of our struggle. This is just the beginning of our crusade to save Humanity. Be faithful! Be strong! Be vigilant!"
-	</description>
+  </description>
 </ModMetaData>
