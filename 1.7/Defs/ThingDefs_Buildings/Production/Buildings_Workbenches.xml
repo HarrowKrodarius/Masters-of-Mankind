@@ -1,7 +1,7 @@
 <Defs>
 	<WorkGiverDef>
 		<defName>GW_Ruler_Autoforge</defName>
-		<label>fabricate things</label>
+		<label>work at Vulkan's autoforge</label>
 		<giverClass>WorkGiver_DoBill</giverClass>
 		<workType>Crafting</workType>
 		<priorityInType>50</priorityInType>
