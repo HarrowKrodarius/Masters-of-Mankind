@@ -1,12 +1,12 @@
 # Masters of Mankind Development Roadmap
 
 The collection-wide development plan is maintained in
-GrimWorld Framework.
+[GrimWorld Framework](https://github.com/HarrowKrodarius/GrimWorld-Framework/blob/main/ROADMAP.md).
 
 The authoritative live task tracker is the
 [GrimWorld Development Board](https://github.com/users/HarrowKrodarius/projects/2).
 
-## Phase 01 - Restoration
+## Phase 01 - Restoration (complete)
 
 Task: GW-010.
 
@@ -25,16 +25,12 @@ Completed within the documented technical scope:
 - Own Combat Extended compatibility patches, tested with Combat
   Extended.
 
-Remaining:
+## Compatibility Notes
 
-- Final collection release preparation (documentation and remote staging publication complete).
-- Collection-wide Base Game, DLC and relevant external
-  framework compatibility acceptance.
-- Applicable redistribution and release review.
-
-## Final Phase 01 Compatibility Audit
-
-Masters of Mankind investigations include:
+The collection-wide compatibility checks before the release are
+complete, with documented limitations; see
+[README.md](README.md) and the central roadmap. Topics noted
+during the restoration of Masters of Mankind:
 
 - Gameplay without Combat Extended.
 - Research order without Angels of Death.
@@ -42,14 +38,11 @@ Masters of Mankind investigations include:
   Extended later ships its own Masters of Mankind patch.
 - Other applicable official DLC functionality.
 
-The audit is a mandatory prerequisite for Phase 02.
+## Phase 02 - Initial Workshop Release (complete)
 
-Previously accepted evidence should be reused where applicable.
-
-## Phase 02 - Initial Workshop Release
-
-Publish the restored module as part of the accepted collection,
-after release requirements and permissions have been satisfied.
+Version 1.0.0 was released on 2026-12-22:
+[Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3860696957),
+part of the [GrimWorld Unofficial collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3860700249).
 
 The original Workshop publication identifier must not be reused.
 
@@ -62,7 +55,8 @@ Potential future work includes:
   the original team avoided by removing it.
 - Further compatibility improvements.
 
-No new gameplay features are required for the initial restoration.
+The order of new work across the collection is in the
+[central roadmap](https://github.com/HarrowKrodarius/GrimWorld-Framework/blob/main/ROADMAP.md#current-order-of-work).
 
 All future development remains subject to the central roadmap,
 technical feasibility and applicable permissions.
